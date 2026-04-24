@@ -10,7 +10,7 @@ public class GasolineEngine implements Engine {
 
     @Override
     public void decrease() {
-      speed--;
+        speed--;
     }
 
     @Override

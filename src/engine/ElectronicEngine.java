@@ -2,8 +2,9 @@ package engine;
 
 public class ElectronicEngine implements Engine{
     private int speed = 0;
-    public void increase() { speed++; }
-    public void decrease() { speed--; }
-    public int getInternalSpeed() { return speed; }
-    public String getName() { return "Electronic Engine"; }
+
+    @Override public void increase() { speed++; }
+    @Override public void decrease() { speed--; }
+    @Override public int getInternalSpeed() { return speed; }
+    @Override public String getName() { return "Electronic Engine"; }
 }

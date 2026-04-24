@@ -46,11 +46,10 @@ public class Car {
     }
 
     private void syncEngine() {
-        // Advise the engine of current speed (specifically for Hybrid logic)
+
         if (engine instanceof MixedHybridEngine) {
             ((MixedHybridEngine) engine).updateCarSpeed(this.speed);
         }
-        // Requirement: Car advises engine to increase/decrease speed
         engine.increase();
     }
 }
